@@ -1,0 +1,32 @@
+# Thêm các file này vào .gitignore để không push lên Git
+
+# Môi trường
+.env
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Videos (không push videos lên Git - dung lượng lớn)
+downloads/
+edited/
+posted/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+temp-audio.m4a
+*.tmp

@@ -1,0 +1,7 @@
+# Test URLs - Thêm URLs TikTok/Douyin của bạn vào đây
+# Mỗi dòng 1 URL
+
+# Ví dụ (thay bằng URL thật):
+# https://www.tiktok.com/@user/video/1234567890
+# https://vm.tiktok.com/ZMhY12abc/
+# https://www.douyin.com/video/1234567890

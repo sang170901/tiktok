@@ -1,0 +1,29 @@
+# Thư viện xử lý video
+moviepy==1.0.3
+opencv-python==4.8.1.78
+
+# Thư viện tải video và scraping
+yt-dlp==2023.11.16
+requests==2.31.0
+beautifulsoup4==4.12.2
+
+# Selenium để tương tác với web (nếu cần)
+selenium==4.15.2
+webdriver-manager==4.0.1
+
+# Playwright (mạnh hơn Selenium)
+playwright==1.40.0
+
+# Xử lý dữ liệu
+pandas==2.1.3
+
+# Database
+sqlalchemy==2.0.23
+
+# Tiện ích
+python-dotenv==1.0.0
+tqdm==4.66.1
+pillow==10.1.0
+
+# API translate (optional)
+googletrans==4.0.0rc1
